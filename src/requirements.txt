@@ -1,0 +1,3 @@
+# runtime pins for tool-helldivers-2-2026 (fb9f-3a9102)
+click>=8,<9
+# m8ra-42ba
