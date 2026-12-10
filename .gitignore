@@ -1,0 +1,7 @@
+# fb9f-3a9102
+.venv/
+target/
+*.gem
+*.egg-info/
+.DS_Store
+# gpaq-7c1c
